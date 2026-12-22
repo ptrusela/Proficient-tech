@@ -1,0 +1,13 @@
+Payment infrastructure is where good engineering judgment pays real dividends.
+
+Most technical founders treat payment processing as a vendor decision. It isn't. It's an architecture decision that touches your authorization rates, your PCI scope, your reconciliation workflows, and your ability to recover when something goes wrong at scale.
+
+The critical insight that gets missed early: processor-native tokens lock you in. If you ever migrate processors or add a secondary one, you lose stored payment methods for recurring customers. Portable tokenization isn't a nice-to-have — it's the choice that keeps your options open.
+
+False declines cost three to four times more than fraud. Yet most teams optimise for fraud prevention and treat declined transactions as background noise. A 1% authorization rate improvement on $10M ARR is material revenue. That number deserves to be in your engineering metrics dashboard.
+
+The teams that handle payments well build the same way they'd build around a database: async-first, idempotent, observable, with runbooks written before they're needed. The ones that struggle treat it like a third-party widget and wonder why they're debugging webhooks at 2 a.m.
+
+The full technical breakdown — stack layers, evaluation criteria, scaling milestones — is on the Proficient blog: proficient.tech
+
+#payments #fintech #paymentinfrastructure #engineeringleadership #startup
