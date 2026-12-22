@@ -1,0 +1,40 @@
+--- EMAIL 1 (Awareness) ---
+Subject: The payment mistake that costs more than fraud
+
+Payment processing looks deceptively simple until you're debugging a failed webhook at 2 a.m. while customers flood your Slack.
+
+One insight worth sitting with: false declines cost three to four times more than fraud. A 1% improvement in authorization rate on $10M ARR is meaningful revenue — not a rounding error.
+
+Most technical teams pick a processor, ship the integration, and move on. The ones that scale cleanly treat payment infrastructure the same way they treat a database: with instrumentation, failure planning, and a clear data model from day one.
+
+Worth a read if payments are on your roadmap.
+
+— The Proficient Team
+
+--- EMAIL 2 (Consideration, send 4 days later) ---
+Subject: Where payment stacks quietly accumulate debt
+
+The integration that got you to $1M GMV often has hidden problems that only surface at $5M or $10M.
+
+A few patterns we see repeatedly: checkout flows with synchronous API calls that expose users to P99 latency tails, processor-native tokens that make it painful to ever switch or add a secondary processor, and no alerting on authorization rate anomalies until they show up as missing revenue.
+
+None of these are obvious mistakes. They're reasonable early decisions that don't age well.
+
+At Proficient, we work with growth-stage teams to audit existing payment architecture and identify exactly where debt is compounding before it becomes an incident. Sometimes it's a quick fix. Sometimes it's a phased migration plan.
+
+Either way, it's better to know now.
+
+— The Proficient Team
+
+--- EMAIL 3 (Decision, send 3 days after email 2) ---
+Subject: A second set of eyes on your payment stack
+
+If any of this has been relevant — authorization rates underperforming, PCI scope creep, a processor migration on the horizon, or just a stack that's grown faster than the team's confidence in it — it's worth a conversation.
+
+Proficient specializes in payment infrastructure for growth-stage companies. No generic advice, no vendor kickbacks — just experienced engineers who have worked through these problems before.
+
+A one-hour architecture review often surfaces more than months of internal debugging.
+
+Book a call at proficient.tech whenever the timing is right.
+
+— The Proficient Team
