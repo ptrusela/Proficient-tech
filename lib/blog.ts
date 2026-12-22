@@ -15,6 +15,157 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: "dual-pricing-for-contractors-how-it-works-when-it-makes-sense",
+    title: "Dual Pricing for Contractors: How It Works and When It Makes Sense",
+    excerpt:
+      "Contractors run on thin margins and large tickets, which is exactly where a 3 percent card fee hurts most. Dual pricing lets the job pay for itself instead of the fee eating the profit. Here is how it works, the math on a real job, and when it is and is not the right fit.",
+    date: "2026-12-22",
+    readTime: "7 min read",
+    category: "Payments",
+    body: [
+      {
+        type: "p",
+        text: "A contractor bids a $60,000 kitchen remodel at a 10 percent net margin. That is $6,000 of profit for months of coordination, labor, materials, and risk. The homeowner pays the final invoice by credit card. At a 3 percent effective rate, the card fee is $1,800. Nearly a third of the profit on the job just went to the card network, the issuing bank, and the processor.",
+      },
+      {
+        type: "p",
+        text: "Most contractors know this and absorb it anyway, because the alternative sounds like an argument with the customer. Dual pricing is the structure that removes the argument. It is also one of the few changes a contractor can make to margin without raising a single customer's total price.",
+      },
+      {
+        type: "h3",
+        text: "Why Contractors Feel Card Fees More Than Almost Anyone",
+      },
+      {
+        type: "p",
+        text: "Retail businesses take thousands of small transactions where the fee on each one is a few dollars. Contractors take a small number of very large ones. A single deposit, progress payment, or final invoice can run from several thousand dollars to tens of thousands. The fee scales with the ticket, and on a thin-margin job the fee is not a rounding error. It is a line item that competes directly with profit.",
+      },
+      {
+        type: "p",
+        text: "Three things make it worse for contractors specifically:",
+      },
+      {
+        type: "list",
+        items: [
+          "Large, keyed, card-not-present payments. Invoices paid through a link or entered by phone typically price higher than swiped consumer transactions, and premium rewards cards carry some of the highest interchange in the system.",
+          "Thin and unpredictable margins. Material costs move, change orders happen, and a job that was a 12 percent margin at bid can be 6 percent at closeout. Fixed percentage costs do not flex with that.",
+          "Customers who have other ways to pay. Commercial clients, property managers, and many homeowners can pay by check or ACH just as easily. Absorbing a card fee on a payment that could have been free is a choice, not a requirement.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "How Dual Pricing Works",
+      },
+      {
+        type: "p",
+        text: "Under dual pricing, the business presents two prices for the same job: a card price and a cash price. The cash price applies when the customer pays by check, ACH, or cash. The card price applies when the customer pays by credit or debit card. The difference between the two is sized to cover the cost of accepting the card.",
+      },
+      {
+        type: "p",
+        text: "On the $60,000 remodel, the contractor's standard price is the card price. A customer who pays by ACH receives a cash discount that reflects the processing cost avoided. A customer who prefers to put it on a rewards card pays the standard price and keeps their points. In both cases the contractor nets the same amount after fees. The customer is the one choosing which path they want, and nobody is surprised at the end of the job.",
+      },
+      {
+        type: "p",
+        text: "The structure matters. Card network rules and federal law permit businesses to offer a discount for non-card payment, provided it is disclosed clearly before the customer commits. That is why dual pricing is built around a posted, disclosed price difference rather than a fee added at the register. The disclosure belongs on the estimate, the contract, and the invoice, and it should be impossible to miss.",
+      },
+      {
+        type: "h3",
+        text: "Dual Pricing vs. Surcharging",
+      },
+      {
+        type: "p",
+        text: "Surcharging is the related approach: the price stays the same, and a disclosed fee is added when the customer pays by card. Both recover the cost of acceptance. They are not interchangeable.",
+      },
+      {
+        type: "list",
+        items: [
+          "Dual pricing is framed as a discount for paying without a card. It is often easier to present to customers because nobody is being charged extra, and it is not subject to the same caps and restrictions that apply to surcharges.",
+          "Surcharging adds a line item when a card is used. It is capped by the card brands, restricted or prohibited on some card types, and limited by law in a number of states, so it needs more careful handling.",
+          "Which one fits depends on the business, the state, and how customers expect to see pricing. Proficient configures either model rather than forcing every contractor into the same one.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "The Math on a Real Month",
+      },
+      {
+        type: "p",
+        text: "Take a contractor billing $150,000 a month, with $60,000 of that arriving by card at a 3 percent effective rate. The monthly card cost is $1,800, or $21,600 a year. That is the number to defeat.",
+      },
+      {
+        type: "p",
+        text: "Under dual pricing, two things happen. Customers who would have paid by card but can just as easily pay by ACH now have a reason to switch, and every dollar that moves to ACH costs nothing to process. Customers who stay on cards pay the card price, which covers the processing cost. If a third of the card volume moves to ACH, $20,000 a month stops incurring a fee, and the remaining card volume no longer reduces the contractor's net. Depending on how the program is structured, that can return somewhere between $1,000 and $1,800 a month to the business without changing the total any individual customer agreed to pay.",
+      },
+      {
+        type: "p",
+        text: "Over a year, that is $12,000 to $21,600 retained on the same revenue. For a contractor running at a 10 percent net margin, recovering that amount is equivalent to winning roughly $120,000 to $216,000 of additional revenue, without the sales effort, the added labor, or the new jobs to manage.",
+      },
+      {
+        type: "h3",
+        text: "When Dual Pricing Makes Sense for a Contractor",
+      },
+      {
+        type: "list",
+        items: [
+          "Average ticket above roughly $1,000. The larger the payment, the larger the fee, and the more a customer notices a meaningful discount for paying by ACH.",
+          "A meaningful share of customers who can pay by check or ACH. Commercial work, property management, repeat clients, and homeowners paying from savings are all strong candidates.",
+          "Thin margins where the fee is a visible share of profit. If the card fee is eating 20 to 30 percent of net on large jobs, the case is easy to make.",
+          "Progress billing and deposits. Staged payments multiply the number of large transactions, and each one is an opportunity to route the payment cheaply.",
+          "Work sold through estimates rather than posted prices. A written estimate is the natural place to present both prices clearly before the customer signs.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "When It Is Not the Right Fit",
+      },
+      {
+        type: "p",
+        text: "Dual pricing is not universal, and honest advice includes the cases where it does not fit.",
+      },
+      {
+        type: "list",
+        items: [
+          "Highly price-compared bids. If customers collect several quotes and compare the headline number, the card price is the one on the page. In heavily competitive bid situations, the pricing structure and disclosure need to be designed so the contractor is not losing jobs on the headline figure.",
+          "Small-ticket service calls. On a $150 repair, the fee is small enough that the complexity may not be worth it. Dual pricing earns its place on larger tickets.",
+          "Businesses that cannot disclose clearly. The model depends on the customer seeing both prices before they commit. A contractor who cannot put it on the estimate and the contract should not use it.",
+          "Jurisdictions or card types with their own rules. State law and card brand rules vary, and the details are worth confirming for the specific business before launch.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "What a Contractor Needs to Get It Right",
+      },
+      {
+        type: "p",
+        text: "The pricing model is the easy part. Execution is where contractors either keep the savings or lose them to confusion.",
+      },
+      {
+        type: "list",
+        items: [
+          "Disclosure on every document. The estimate, the contract, the invoice, and the payment page should all show the same two prices in the same language.",
+          "A payment flow that makes ACH the easy path. If the invoice link defaults to a card form and buries the bank option, customers will pay by card and the program saves nothing.",
+          "A processing relationship that supports it. A merchant account that treats large keyed transactions as high risk can undo the savings through higher rates or holds. The account and the pricing model have to be built together.",
+          "Documentation that holds up in a dispute. Large-ticket contractor work is a common source of chargebacks, particularly when a customer is unhappy with a finished job. Signed contracts, change-order approvals, progress photos, and delivery of the disclosed terms are the evidence that defends a payment later.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "How Proficient Sets It Up",
+      },
+      {
+        type: "p",
+        text: "Proficient deploys dual pricing for contractors through RapidPayLink, the payment software that handles the checkout logic, the customer-facing disclosure, and the payment flow. Invoices carry both prices, the payment page presents ACH as the clear lower-cost option, and the compliance language is built in rather than left to the contractor to write.",
+      },
+      {
+        type: "p",
+        text: "The merchant account underneath is placed to match how contractors actually get paid: large tickets, deposits, progress billing, and keyed or link-based payments. That is the part software alone cannot fix, and it is why the pricing model and the processing relationship are set up together.",
+      },
+      {
+        type: "p",
+        text: "If your business processes $50,000 or more per month and you want to see what your statement looks like under a dual pricing model, <a href=\"https://proficient.tech/savings-audit\">submit your statement here</a> for a free audit, or reach out at <a href=\"mailto:info@proficient.tech\">info@proficient.tech</a>. The audit is free, and the conversation starts with your numbers.",
+      },
+    ],
+  },
+  {
     slug: "tokenized-deposits-vs-stablecoins-regulators-drew-the-line",
     title: "Tokenized Deposits vs. Stablecoins: Why Regulators Just Drew a Line Between \"Moves Like Cash\" and \"Counts as Cash\"",
     excerpt:
@@ -4028,6 +4179,11 @@ export function getAllPosts(): BlogPost[] {
 }
 
 export const relatedPostsMap: Record<string, string[]> = {
+  "dual-pricing-for-contractors-how-it-works-when-it-makes-sense": [
+    "rapidpaylink-eliminate-card-processing-fees",
+    "work-smarter-ai-augmentation-dual-pricing",
+    "business-capital-for-payment-processing-merchants",
+  ],
   "tokenized-deposits-vs-stablecoins-regulators-drew-the-line": [
     "genius-act-stablecoin-rules-final-january-2027",
     "stablecoin-settlement-boring-mastercard-hsbc-fsb-g20",
